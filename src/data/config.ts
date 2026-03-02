@@ -37,7 +37,7 @@ const config = {
     return this.site + "/assets/seo/og-image.png";
   },
   social: {
-    twitter: "https://x.com/_Abhi_Speaks/",
+    twitter: "https://x.com/Asad4540/",
     linkedin: "https://www.linkedin.com/in/asad-chaudhary/",
     instagram: "https://www.instagram.com/asxd.07/",
     facebook: "",
